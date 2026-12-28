@@ -74,6 +74,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% var(--br-photo-y, 50%);
 }
 .br-hero__content {
   min-width: 0;
@@ -192,6 +193,7 @@ a.br-trust__point:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% 15%;
   transition: transform 0.5s ease;
 }
 .br-cat:hover .br-cat__media img {

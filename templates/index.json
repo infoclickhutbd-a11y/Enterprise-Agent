@@ -4,6 +4,7 @@
       "type": "br-hero",
       "settings": {
         "image": "shopify://shop_images/Red-RB-Sellars-Shirt.jpg",
+        "photo_position": 20,
         "heading": "Country clothing made for real life",
         "text": "<p>Hard-wearing RB Sellars work shirts for farming, work and the outdoors.</p>",
         "button_1": "Shop men",
@@ -195,8 +196,8 @@
     "story": {
       "type": "br-story",
       "settings": {
-        "image": "shopify://shop_images/rn-image_picker_lib_temp_c5c0d85c-da66-469f-ba24-50d1c85df9eb.jpg",
-        "image_2": "shopify://shop_images/20250315_140235.jpg",
+        "image": "shopify://shop_images/rn-image_picker_lib_temp_223c0227-ebff-4978-84c8-8968c00cef22.jpg",
+        "image_2": "shopify://shop_images/20250411_100340.jpg",
         "heading": "Run by farmers, from our farm in Northumberland",
         "text": "<p>We spent years looking for work shirts that could handle daily farm work. Then we found RB Sellars, an Australian brand, and friends and neighbours kept asking where we got them.</p><p>So we brought them to the UK. We keep a growing range in stock here for men, women and children.</p>",
         "signature": "Isobel & Stephen",
