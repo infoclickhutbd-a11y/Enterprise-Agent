@@ -1,0 +1,73 @@
+{%- comment -%}
+  Bleak Ridge: Hero
+  Split layout: solid colour panel with the message, photo beside it (photo first on mobile).
+  The photo crop follows the focal point set on the image in the Theme Editor.
+{%- endcomment -%}
+{{ 'br-sections.css' | asset_url | stylesheet_tag }}
+
+<div class="br-hero color-{{ section.settings.color_scheme }} gradient">
+  <div class="br-hero__media">
+    {%- if section.settings.image != blank -%}
+      {{
+        section.settings.image
+        | image_url: width: 2000
+        | image_tag:
+          loading: 'eager',
+          fetchpriority: 'high',
+          widths: '400, 600, 800, 1000, 1200, 1600, 2000',
+          sizes: '(min-width: 900px) 58vw, 100vw'
+      }}
+    {%- else -%}
+      {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+    {%- endif -%}
+  </div>
+  <div class="br-hero__content">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="br-hero__heading">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+    {%- if section.settings.text != blank -%}
+      <div class="br-hero__text">{{ section.settings.text }}</div>
+    {%- endif -%}
+    <div class="br-hero__actions">
+      {%- if section.settings.button_1 != blank -%}
+        <a class="button" href="{{ section.settings.link_1 | default: routes.all_products_collection_url }}">
+          {{- section.settings.button_1 | escape -}}
+        </a>
+      {%- endif -%}
+      {%- if section.settings.button_2 != blank -%}
+        <a class="button" href="{{ section.settings.link_2 | default: routes.all_products_collection_url }}">
+          {{- section.settings.button_2 | escape -}}
+        </a>
+      {%- endif -%}
+      {%- if section.settings.link_label != blank -%}
+        <a class="br-link" href="{{ section.settings.link_3 | default: routes.all_products_collection_url }}">
+          {{- section.settings.link_label | escape -}}
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Hero (Bleak Ridge)",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": { "groups": ["header", "footer"] },
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo", "info": "2000 x 1600 px or larger. Set the focal point so faces stay in frame." },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Country clothing made for real life" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Hard-wearing clothing for farming, work and the outdoors.</p>" },
+    { "type": "header", "content": "Buttons" },
+    { "type": "text", "id": "button_1", "label": "First button", "default": "Shop men" },
+    { "type": "url", "id": "link_1", "label": "First button link" },
+    { "type": "text", "id": "button_2", "label": "Second button", "default": "Shop women" },
+    { "type": "url", "id": "link_2", "label": "Second button link" },
+    { "type": "text", "id": "link_label", "label": "Text link", "default": "Shop children" },
+    { "type": "url", "id": "link_3", "label": "Text link destination" },
+    { "type": "header", "content": "Section" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+  ],
+  "presets": [{ "name": "Hero (Bleak Ridge)" }]
+}
+{% endschema %}

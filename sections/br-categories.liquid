@@ -1,0 +1,78 @@
+{%- comment -%}
+  Bleak Ridge: Category tiles
+  "From" prices are read live from the collection, so they always match the product pages.
+{%- endcomment -%}
+{{ 'br-sections.css' | asset_url | stylesheet_tag }}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width br-section" style="--br-pt: {{ section.settings.padding_top }}px; --br-pb: {{ section.settings.padding_bottom }}px;">
+    {%- if section.settings.heading != blank -%}
+      <div class="br-head"><h2 class="br-heading">{{ section.settings.heading | escape }}</h2></div>
+    {%- endif -%}
+    <ul class="br-cats" role="list" style="--br-cols: {{ section.blocks.size | at_least: 1 | at_most: 4 }};">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign collection = block.settings.collection
+          assign tile_image = block.settings.image | default: collection.featured_image
+          assign tile_title = block.settings.title | default: collection.title
+          assign from_product = collection.products | sort: 'price' | first
+        -%}
+        <li {{ block.shopify_attributes }}>
+          <a class="br-cat" href="{{ collection.url | default: routes.collections_url }}">
+            <span class="br-cat__media">
+              {%- if tile_image != blank -%}
+                {{
+                  tile_image
+                  | image_url: width: 1200
+                  | image_tag:
+                    loading: 'lazy',
+                    widths: '300, 450, 600, 900, 1200',
+                    sizes: '(min-width: 750px) 33vw, 100vw',
+                    alt: ''
+                }}
+              {%- else -%}
+                {{ 'collection-1' | placeholder_svg_tag: 'placeholder-svg' }}
+              {%- endif -%}
+            </span>
+            <span class="br-cat__row">
+              <span class="br-cat__title h3">{{ tile_title | default: 'Collection' | escape }}</span>
+              {%- if section.settings.show_price and from_product != blank -%}
+                <span class="br-cat__price">From {{ from_product.price_min | money }}</span>
+              {%- endif -%}
+            </span>
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Category tiles",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 4,
+  "disabled_on": { "groups": ["header", "footer"] },
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by category" },
+    { "type": "checkbox", "id": "show_price", "label": "Show lowest price", "default": true, "info": "Read live from the collection." },
+    { "type": "header", "content": "Section" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Category",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "image_picker", "id": "image", "label": "Photo", "info": "Leave empty to use the collection image." },
+        { "type": "text", "id": "title", "label": "Title", "info": "Leave empty to use the collection name." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Category tiles", "blocks": [{ "type": "category" }, { "type": "category" }, { "type": "category" }] }]
+}
+{% endschema %}

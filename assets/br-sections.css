@@ -1,0 +1,432 @@
+/* Bleak Ridge: shared styles for br-* sections. Mobile-first.
+   Colours come from the theme's colour schemes, fonts from theme settings. */
+
+.br-section {
+  padding-top: calc(var(--br-pt, 64px) * 0.7);
+  padding-bottom: calc(var(--br-pb, 64px) * 0.7);
+}
+.br-heading {
+  margin: 0;
+  max-width: 24ch;
+  font-size: calc(var(--font-heading-scale) * 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.br-lead {
+  max-width: 60ch;
+  margin: 1.2rem 0 0;
+}
+.br-lead p,
+.br-copy p {
+  margin: 0 0 1.4rem;
+}
+.br-lead > *:last-child,
+.br-copy > *:last-child {
+  margin-bottom: 0;
+}
+.br-head {
+  margin-bottom: 2.8rem;
+}
+.br-link {
+  color: rgb(var(--color-foreground));
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 0.2rem;
+  text-underline-offset: 0.5rem;
+}
+.br-link:hover {
+  text-decoration-thickness: 0.3rem;
+}
+@media screen and (min-width: 750px) {
+  .br-section {
+    padding-top: var(--br-pt, 64px);
+    padding-bottom: var(--br-pb, 64px);
+  }
+  .br-heading {
+    font-size: calc(var(--font-heading-scale) * 4.4rem);
+  }
+  .br-head {
+    margin-bottom: 4rem;
+  }
+}
+
+.br-lead a,
+.br-copy a {
+  color: rgb(var(--color-foreground));
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+/* ---------- Hero ---------- */
+.br-hero {
+  display: grid;
+}
+.br-hero__media {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 5 / 4;
+}
+.br-hero__media img,
+.br-hero__media .placeholder-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.br-hero__content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3.6rem 2rem 4rem;
+}
+.br-hero__heading {
+  margin: 0;
+  max-width: 12ch;
+  font-size: calc(var(--font-heading-scale) * clamp(4.4rem, 12vw, 5.6rem));
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+}
+.br-hero__text {
+  max-width: 40ch;
+  margin: 1.8rem 0 0;
+  font-size: 1.8rem;
+  line-height: 1.5;
+}
+.br-hero__text p {
+  margin: 0;
+}
+.br-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.2rem 1.6rem;
+  margin-top: 2.8rem;
+}
+@media screen and (min-width: 900px) {
+  .br-hero {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    min-height: 62rem;
+  }
+  .br-hero__content {
+    order: -1;
+    padding: 6rem 5rem 6rem max(5rem, calc((100vw - var(--page-width)) / 2 + 5rem));
+  }
+  .br-hero__media {
+    aspect-ratio: auto;
+  }
+  .br-hero__heading {
+    font-size: calc(var(--font-heading-scale) * clamp(5.6rem, 5.4vw, 8rem));
+  }
+}
+
+/* ---------- Trust strip ---------- */
+.br-trust__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.br-trust__point {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 2.4rem;
+  color: rgb(var(--color-foreground));
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+}
+a.br-trust__point:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+.br-trust__point .svg-wrapper {
+  flex: 0 0 2.2rem;
+  width: 2.2rem;
+  height: 2.2rem;
+}
+.br-trust__point svg {
+  width: 100%;
+  height: 100%;
+}
+@media screen and (min-width: 990px) {
+  .br-trust__list {
+    display: flex;
+    justify-content: space-between;
+    gap: 2.4rem;
+  }
+  .br-trust__point {
+    font-size: 1.5rem;
+  }
+}
+
+/* ---------- Category tiles ---------- */
+.br-cats {
+  display: grid;
+  gap: 2.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.br-cat {
+  display: block;
+  color: rgb(var(--color-foreground));
+  text-decoration: none;
+}
+.br-cat__media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 5 / 4;
+  background: rgba(var(--color-foreground), 0.06);
+}
+.br-cat__media img,
+.br-cat__media .placeholder-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.br-cat:hover .br-cat__media img {
+  transform: scale(1.03);
+}
+.br-cat__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.2rem;
+  margin-top: 1.4rem;
+}
+.br-cat__title {
+  margin: 0;
+  font-size: calc(var(--font-heading-scale) * 2.4rem);
+  line-height: 1.15;
+}
+.br-cat:hover .br-cat__title {
+  text-decoration: underline;
+  text-decoration-thickness: 0.2rem;
+  text-underline-offset: 0.5rem;
+}
+.br-cat__price {
+  flex-shrink: 0;
+  font-size: 1.5rem;
+}
+@media screen and (min-width: 750px) {
+  .br-cats {
+    grid-template-columns: repeat(var(--br-cols, 3), minmax(0, 1fr));
+    gap: 2.4rem;
+  }
+  .br-cat__media {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+/* ---------- Shirt guide ---------- */
+.br-shirt {
+  display: grid;
+  gap: 3.2rem;
+}
+.br-shirt__figure {
+  margin: 0;
+}
+.br-shirt__figure svg,
+.br-shirt__figure img {
+  display: block;
+  width: 100%;
+  max-width: 58rem;
+  height: auto;
+  margin: 0 auto;
+}
+.br-shirt__figure figcaption {
+  margin-top: 1.2rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+.br-shirt__list {
+  display: grid;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.br-shirt__item {
+  display: grid;
+  grid-template-columns: 3.2rem minmax(0, 1fr);
+  gap: 1.4rem;
+}
+.br-shirt__num {
+  display: grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  border-radius: 50%;
+  background: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.br-shirt__title {
+  margin: 0.2rem 0 0.4rem;
+  font-size: calc(var(--font-heading-scale) * 2.1rem);
+  line-height: 1.2;
+}
+.br-shirt__text p {
+  margin: 0;
+  line-height: 1.55;
+}
+.br-shirt__more {
+  margin: 3.2rem 0 0;
+}
+@media screen and (min-width: 990px) {
+  .br-shirt {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+    gap: 7rem;
+    align-items: center;
+  }
+}
+
+/* ---------- Story ---------- */
+.br-story {
+  display: grid;
+  gap: 3.2rem;
+}
+.br-story__media {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 1.2rem;
+  align-items: end;
+}
+.br-story__media--single {
+  grid-template-columns: 1fr;
+}
+.br-story__media img,
+.br-story__media .placeholder-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.br-story__media > :nth-child(2) {
+  aspect-ratio: 3 / 4;
+}
+.br-story .br-copy {
+  max-width: 58ch;
+  margin-top: 2rem;
+}
+.br-story__sign {
+  margin: 2rem 0 0;
+  color: rgb(var(--color-foreground));
+  font-weight: 600;
+}
+.br-story__action {
+  margin: 2.4rem 0 0;
+}
+@media screen and (min-width: 990px) {
+  .br-story {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 7rem;
+    align-items: center;
+  }
+}
+
+/* ---------- Help panels ---------- */
+.br-help {
+  display: grid;
+  gap: 3.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.br-help__item {
+  padding-top: 2.4rem;
+  border-top: 0.3rem solid rgb(var(--color-foreground));
+}
+.br-help__title {
+  margin: 0 0 1rem;
+  font-size: calc(var(--font-heading-scale) * 2.6rem);
+  line-height: 1.15;
+}
+.br-help__item .br-copy {
+  max-width: 52ch;
+  margin-bottom: 1.8rem;
+}
+@media screen and (min-width: 750px) {
+  .br-help {
+    grid-template-columns: repeat(var(--br-cols, 2), minmax(0, 1fr));
+    gap: 4.8rem;
+  }
+}
+
+/* ---------- FAQ ---------- */
+.br-faq {
+  display: grid;
+  gap: 2.8rem;
+}
+.br-faq__item {
+  border-bottom: 0.1rem solid rgba(var(--color-foreground), 0.25);
+}
+.br-faq__item:first-child {
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.25);
+}
+.br-faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.6rem;
+  padding: 1.8rem 0;
+  color: rgb(var(--color-foreground));
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+.br-faq__item summary::-webkit-details-marker {
+  display: none;
+}
+.br-faq__item summary .svg-wrapper {
+  flex: 0 0 1.4rem;
+  width: 1.4rem;
+  transition: transform 0.2s ease;
+}
+.br-faq__item summary .icon-caret {
+  position: static;
+  width: 100%;
+  height: auto;
+}
+.br-faq__item[open] summary .svg-wrapper {
+  transform: rotate(180deg);
+}
+.br-faq__item .br-copy {
+  max-width: 62ch;
+  padding-bottom: 2rem;
+}
+.br-faq__item summary:focus-visible {
+  outline: 0.2rem solid rgb(var(--color-foreground));
+  outline-offset: 0.2rem;
+}
+@media screen and (min-width: 990px) {
+  .br-faq {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: 7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .br-cat__media img,
+  .br-faq__item summary .svg-wrapper {
+    transition: none;
+  }
+  .br-cat:hover .br-cat__media img {
+    transform: none;
+  }
+}

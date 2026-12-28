@@ -1,1 +1,364 @@
-{"sections":{"image_banner":{"type":"image-banner","blocks":{"heading":{"type":"heading","settings":{"heading":"Country Clothing Made for Real Life","heading_size":"h1"}},"text_MEYMV9":{"type":"text","settings":{"text":"<strong>Hard-wearing clothing for farming, work, and the outdoors.<\/strong>","text_style":"subtitle"}},"button":{"type":"buttons","settings":{"button_label_1":"Shop Men","button_link_1":"shopify:\/\/collections\/mens-shirts","button_style_secondary_1":false,"button_label_2":"Shop Women","button_link_2":"shopify:\/\/collections\/womens-shirts","button_style_secondary_2":false}}},"block_order":["heading","text_MEYMV9","button"],"settings":{"image":"shopify:\/\/shop_images\/Red-RB-Sellars-Shirt.jpg","image_2":"shopify:\/\/shop_images\/rn-image_picker_lib_temp_9466e10b-99c4-441a-8244-c689fce62da7.jpg","image_overlay_opacity":20,"image_height":"large","image_behavior":"none","desktop_content_position":"bottom-center","desktop_content_alignment":"center","show_text_box":false,"color_scheme":"scheme-3","stack_images_on_mobile":false,"mobile_content_alignment":"center","show_text_below":false}},"featured_collection":{"type":"featured-collection","disabled":true,"settings":{"collection":"tough-cotton-work-shirts","products_to_show":8,"title":"Shop Our Work Shirts","heading_size":"h1","description":"<p>Tough, durable, and made to endure—our Australian cotton twill shirts are designed to withstand the toughest tasks and the most enjoyable moments, all with unmatched comfort.<\/p>","show_description":false,"description_style":"body","columns_desktop":3,"enable_desktop_slider":true,"full_width":false,"show_view_all":true,"view_all_style":"solid","color_scheme":"scheme-1","image_ratio":"adapt","image_shape":"default","show_secondary_image":true,"show_vendor":true,"show_rating":true,"quick_add":"standard","columns_mobile":"2","swipe_on_mobile":true,"padding_top":44,"padding_bottom":36}},"collage_eTVdhP":{"type":"collage","blocks":{"collection_A4rRtE":{"type":"collection","settings":{"collection":"mens-shirts"}},"collection_VHTAye":{"type":"collection","settings":{"collection":"womens-shirts"}},"collection_HXrqzb":{"type":"collection","settings":{"collection":"childrens-shirts"}}},"block_order":["collection_A4rRtE","collection_VHTAye","collection_HXrqzb"],"settings":{"heading":"Shop by Category","heading_size":"h1","desktop_layout":"left","mobile_layout":"collage","card_styles":"product-card-wrapper","color_scheme":"","padding_top":36,"padding_bottom":36}},"178964485359bfc7e8":{"type":"apps","blocks":{"judge_me_reviews_testimonials_carousel_QyPRGH":{"type":"shopify:\/\/apps\/judge-me-reviews\/blocks\/testimonials_carousel\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8","settings":{"show_sample_reviews":true,"reviews_selection":"all","products":[],"filter_pinned":false,"filter_featured":false,"filter_custom_tags":"","star_rating":"all","max_reviews":20,"quote_marks_size":"small","product_name_text_size":"small","verified_badge_style":"icon","card_height":"medium","text_size":"small","stars_size":"medium","arrows_position":"bottom","max_width":1100,"corner_styling":"soft","quote_marks_style":"serif","card_color":"#f9f9f9","stars_and_quote_marks_color":"#108474","text_color":"#000000","arrows_color":"#000000","show_border":false,"border_color":"#108474","show_drop_shadow":false,"transition_speed":5,"header_text":"What customers say","show_average_rating":true,"rating_display":"default"}}},"block_order":["judge_me_reviews_testimonials_carousel_QyPRGH"],"settings":{"include_margins":true}},"image_banner_cFB3FX":{"type":"image-banner","blocks":{"heading_yb7WrN":{"type":"heading","settings":{"heading":"Made for people who get things done. At work and beyond","heading_size":"h1"}}},"block_order":["heading_yb7WrN"],"settings":{"image":"shopify:\/\/shop_images\/rn-image_picker_lib_temp_c5c0d85c-da66-469f-ba24-50d1c85df9eb.jpg","image_2":"shopify:\/\/shop_images\/20250315_140235.jpg","image_overlay_opacity":40,"image_height":"small","image_behavior":"none","desktop_content_position":"middle-center","desktop_content_alignment":"center","show_text_box":true,"color_scheme":"","stack_images_on_mobile":true,"mobile_content_alignment":"center","show_text_below":true}},"rich_text_t47hWb":{"type":"rich-text","blocks":{"heading_JTW7Hz":{"type":"heading","settings":{"heading":"Quality Country Clothing & Workwear | Bleak Ridge","heading_size":"h1"}},"text_Y8ekhU":{"type":"text","settings":{"text":"<p>Bleak Ridge is a family-run country clothing business based on our farm in Northumberland. We specialise in hard-wearing RB Sellars - Australian designed workshirts made for farming and rural life - with styles for men, women and children.&nbsp;<\/p><p>Made from durable 100% cotton, our shirts are designed for comfort and movement through long days outdoors, whether you're farming, gardening, working with horses or simply living life in the countryside.&nbsp;<\/p><p>We keep a growing range of RB Sellars shirts in stock here in the UK, ready for work and life beyond it.<\/p>"}},"button_dQKRMX":{"type":"button","settings":{"button_label":"SHOP THE COLLECTION","button_link":"shopify:\/\/collections","button_style_secondary":false,"button_label_2":"","button_link_2":"","button_style_secondary_2":false}}},"block_order":["heading_JTW7Hz","text_Y8ekhU","button_dQKRMX"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"","full_width":true,"padding_top":40,"padding_bottom":52}},"featured_blog_H7BePV":{"type":"featured-blog","settings":{"blog":"news","post_limit":3,"heading":"The Ridge Journal — Tips, Stories & Country Life","heading_size":"h1","columns_desktop":3,"show_view_all":true,"show_image":true,"show_date":true,"show_author":false,"color_scheme":"","padding_top":36,"padding_bottom":36}},"slideshow_mWNkHB":{"type":"slideshow","blocks":{"slide_aW8zy7":{"type":"slide","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/20250411_100340.jpg","image_overlay_opacity":0,"heading":"","heading_size":"h1","subheading":"","button_label":"","link":"","button_style_secondary":false,"show_text_box":false,"box_align":"middle-center","text_alignment":"center","text_alignment_mobile":"center","color_scheme":"scheme-1"}},"slide_XtENPn":{"type":"slide","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/rn-image_picker_lib_temp_223c0227-ebff-4978-84c8-8968c00cef22.jpg","image_overlay_opacity":0,"heading":"","heading_size":"h1","subheading":"","button_label":"","link":"","button_style_secondary":false,"show_text_box":false,"box_align":"middle-center","text_alignment":"center","text_alignment_mobile":"center","color_scheme":"scheme-1"}},"slide_G9WFtP":{"type":"slide","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/rn-image_picker_lib_temp_5609d832-8d11-46c8-a512-a0e260c567c8.jpg","image_overlay_opacity":0,"heading":"","heading_size":"h1","subheading":"","button_label":"","link":"","button_style_secondary":false,"show_text_box":false,"box_align":"middle-center","text_alignment":"center","text_alignment_mobile":"center","color_scheme":""}}},"block_order":["slide_aW8zy7","slide_XtENPn","slide_G9WFtP"],"name":"t:sections.slideshow.presets.name","settings":{"layout":"full_bleed","slide_height":"adapt_image","slider_visual":"counter","auto_rotate":false,"change_slides_speed":5,"image_behavior":"none","show_text_below":true,"accessibility_info":"Slideshow about our brand"}},"image_banner_zFeepV":{"type":"image-banner","blocks":{"heading_mW8Egk":{"type":"heading","disabled":true,"settings":{"heading":"Image banner","heading_size":"h1"}},"text_LnehRC":{"type":"text","disabled":true,"settings":{"text":"Give customers details about the banner image(s) or content on the template.","text_style":"body"}},"buttons_KcEKbx":{"type":"buttons","disabled":true,"settings":{"button_label_1":"Button label","button_link_1":"","button_style_secondary_1":false,"button_label_2":"Button label","button_link_2":"","button_style_secondary_2":false}}},"block_order":["heading_mW8Egk","text_LnehRC","buttons_KcEKbx"],"name":"t:sections.image-banner.presets.name","settings":{"image":"shopify:\/\/shop_images\/rn-image_picker_lib_temp_5609d832-8d11-46c8-a512-a0e260c567c8.jpg","image_overlay_opacity":0,"image_height":"adapt","image_behavior":"none","desktop_content_position":"middle-center","desktop_content_alignment":"center","show_text_box":true,"color_scheme":"","stack_images_on_mobile":true,"mobile_content_alignment":"center","show_text_below":true}}},"order":["image_banner","featured_collection","collage_eTVdhP","178964485359bfc7e8","image_banner_cFB3FX","rich_text_t47hWb","featured_blog_H7BePV","slideshow_mWNkHB","image_banner_zFeepV"]}
+{
+  "sections": {
+    "hero": {
+      "type": "br-hero",
+      "settings": {
+        "image": "shopify://shop_images/Red-RB-Sellars-Shirt.jpg",
+        "heading": "Country clothing made for real life",
+        "text": "<p>Hard-wearing RB Sellars work shirts for farming, work and the outdoors.</p>",
+        "button_1": "Shop men",
+        "link_1": "shopify://collections/mens-shirts",
+        "button_2": "Shop women",
+        "link_2": "shopify://collections/womens-shirts",
+        "link_label": "Shop children",
+        "link_3": "shopify://collections/childrens-shirts",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "trust": {
+      "type": "br-trust",
+      "settings": {
+        "heading": "Why shop with Bleak Ridge",
+        "color_scheme": "scheme-2",
+        "padding_top": 24,
+        "padding_bottom": 24
+      },
+      "blocks": {
+        "shipping": {
+          "type": "point",
+          "settings": {
+            "icon": "truck",
+            "text": "Free shipping when you buy 2+ shirts",
+            "link": "/policies/shipping-policy"
+          }
+        },
+        "dispatch": {
+          "type": "point",
+          "settings": {
+            "icon": "stopwatch",
+            "text": "Usually dispatched within 2 working days",
+            "link": "/policies/shipping-policy"
+          }
+        },
+        "returns": {
+          "type": "point",
+          "settings": {
+            "icon": "return",
+            "text": "30-day returns on unworn shirts",
+            "link": "/policies/refund-policy"
+          }
+        },
+        "stockist": {
+          "type": "point",
+          "settings": {
+            "icon": "check_mark",
+            "text": "Authorised UK stockist of RB Sellars",
+            "link": "shopify://pages/about-us"
+          }
+        }
+      },
+      "block_order": [
+        "shipping",
+        "dispatch",
+        "returns",
+        "stockist"
+      ]
+    },
+    "categories": {
+      "type": "br-categories",
+      "settings": {
+        "heading": "Shop by category",
+        "show_price": true,
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 48
+      },
+      "blocks": {
+        "men": {
+          "type": "category",
+          "settings": {
+            "collection": "mens-shirts"
+          }
+        },
+        "women": {
+          "type": "category",
+          "settings": {
+            "collection": "womens-shirts"
+          }
+        },
+        "children": {
+          "type": "category",
+          "settings": {
+            "collection": "childrens-shirts"
+          }
+        }
+      },
+      "block_order": [
+        "men",
+        "women",
+        "children"
+      ]
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "tough-cotton-work-shirts",
+        "products_to_show": 8,
+        "title": "Our work shirts",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "outline",
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": true,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 48,
+        "padding_bottom": 72
+      }
+    },
+    "shirt_guide": {
+      "type": "br-shirt-guide",
+      "settings": {
+        "heading": "What makes it a work shirt",
+        "text": "<p>RB Sellars shirts are designed in Australia for farm work. This is what you get for your money.</p>",
+        "caption": "Drawing shows a half-button Burton workshirt. Details vary by style.",
+        "link_label": "See all shirts",
+        "link": "shopify://collections/tough-cotton-work-shirts",
+        "color_scheme": "scheme-2",
+        "padding_top": 80,
+        "padding_bottom": 80
+      },
+      "blocks": {
+        "placket": {
+          "type": "feature",
+          "settings": {
+            "title": "Half-button or full-button",
+            "text": "<p>Half-button shirts pull on over your head. Full-button styles are in the range too.</p>"
+          }
+        },
+        "pockets": {
+          "type": "feature",
+          "settings": {
+            "title": "Two chest pockets",
+            "text": "<p>One has a slot for a pen.</p>"
+          }
+        },
+        "stitching": {
+          "type": "feature",
+          "settings": {
+            "title": "Double-stitched seams",
+            "text": "<p>Reinforced where a work shirt takes the strain.</p>"
+          }
+        },
+        "cloth": {
+          "type": "feature",
+          "settings": {
+            "title": "100% cotton twill",
+            "text": "<p>Breathable, in mid-weight and lightweight cloth.</p>"
+          }
+        },
+        "sun": {
+          "type": "feature",
+          "settings": {
+            "title": "Sun protection up to UPF 50+",
+            "text": "<p>The rating depends on the style and colour. Check the product page for yours.</p>"
+          }
+        },
+        "fit": {
+          "type": "feature",
+          "settings": {
+            "title": "Long sleeves, relaxed fit",
+            "text": "<p>Room to lift, reach and bend. Short-sleeved styles are available for men.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "placket",
+        "pockets",
+        "stitching",
+        "cloth",
+        "sun",
+        "fit"
+      ]
+    },
+    "story": {
+      "type": "br-story",
+      "settings": {
+        "image": "shopify://shop_images/rn-image_picker_lib_temp_c5c0d85c-da66-469f-ba24-50d1c85df9eb.jpg",
+        "image_2": "shopify://shop_images/20250315_140235.jpg",
+        "heading": "Run by farmers, from our farm in Northumberland",
+        "text": "<p>We spent years looking for work shirts that could handle daily farm work. Then we found RB Sellars, an Australian brand, and friends and neighbours kept asking where we got them.</p><p>So we brought them to the UK. We keep a growing range in stock here for men, women and children.</p>",
+        "signature": "Isobel & Stephen",
+        "link_label": "Read our story",
+        "link": "shopify://pages/about-us",
+        "color_scheme": "scheme-1",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "178964485359bfc7e8": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_testimonials_carousel_QyPRGH": {
+          "type": "shopify://apps/judge-me-reviews/blocks/testimonials_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "show_sample_reviews": false,
+            "reviews_selection": "all",
+            "products": [],
+            "filter_pinned": false,
+            "filter_featured": false,
+            "filter_custom_tags": "",
+            "star_rating": "all",
+            "max_reviews": 20,
+            "quote_marks_size": "small",
+            "product_name_text_size": "small",
+            "verified_badge_style": "icon",
+            "card_height": "medium",
+            "text_size": "small",
+            "stars_size": "medium",
+            "arrows_position": "bottom",
+            "max_width": 1100,
+            "corner_styling": "soft",
+            "quote_marks_style": "serif",
+            "card_color": "#ebeee9",
+            "stars_and_quote_marks_color": "#a01f2d",
+            "text_color": "#1e241f",
+            "arrows_color": "#1e241f",
+            "show_border": false,
+            "border_color": "#108474",
+            "show_drop_shadow": false,
+            "transition_speed": 5,
+            "header_text": "What customers say",
+            "show_average_rating": true,
+            "rating_display": "default"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_testimonials_carousel_QyPRGH"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "help": {
+      "type": "br-help",
+      "settings": {
+        "heading": "",
+        "color_scheme": "scheme-2",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "sizing": {
+          "type": "panel",
+          "settings": {
+            "title": "Find your size",
+            "text": "<p>Men's shirts run from XS to 5XL, women's from 6 to 22 and children's from 2 to 16. If you're between sizes, size up for easier movement.</p>",
+            "link_label": "Open the size guide",
+            "link": "shopify://pages/sizing"
+          }
+        },
+        "embroidery": {
+          "type": "panel",
+          "settings": {
+            "title": "Add your farm or business logo",
+            "text": "<p>We embroider shirts for orders of 10 or more, usually in 10 to 15 working days. Embroidered shirts can't be returned.</p>",
+            "link_label": "Ask for an embroidery quote",
+            "link": "shopify://pages/embroidery"
+          }
+        }
+      },
+      "block_order": [
+        "sizing",
+        "embroidery"
+      ]
+    },
+    "featured_blog_H7BePV": {
+      "type": "featured-blog",
+      "settings": {
+        "blog": "news",
+        "post_limit": 3,
+        "heading": "The Ridge Journal",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "faq": {
+      "type": "br-faq",
+      "settings": {
+        "heading": "Questions, answered",
+        "text": "<p>Can't see yours? <a href=\"shopify://pages/contact\">Contact us</a> and we'll help.</p>",
+        "color_scheme": "scheme-1",
+        "padding_top": 48,
+        "padding_bottom": 80
+      },
+      "blocks": {
+        "delivery": {
+          "type": "question",
+          "settings": {
+            "question": "How long does UK delivery take?",
+            "answer": "<p>We normally dispatch within 2 working days by Royal Mail 2nd Class. Delivery typically takes 3 to 5 working days after that, and occasionally up to 10.</p><p>See our <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>"
+          }
+        },
+        "international": {
+          "type": "question",
+          "settings": {
+            "question": "Do you ship outside the UK?",
+            "answer": "<p>Yes, by Royal Mail International Tracked. The cost is worked out at checkout. Any customs duties or import taxes are paid by the customer and are not included in the shipping price.</p>"
+          }
+        },
+        "returns": {
+          "type": "question",
+          "settings": {
+            "question": "What if my shirt doesn't fit?",
+            "answer": "<p>You have 30 days after receiving your order to ask for a return. Shirts must be unworn, with tags and in the original packaging. Email <a href=\"mailto:customerservices@bleakridge.co.uk\">customerservices@bleakridge.co.uk</a> first and we'll send instructions.</p><p>Sale items, gift cards and embroidered shirts can't be returned unless faulty. See our <a href=\"/policies/refund-policy\">Refund policy</a>.</p>"
+          }
+        },
+        "sun": {
+          "type": "question",
+          "settings": {
+            "question": "Do the shirts protect against the sun?",
+            "answer": "<p>Many styles have a UPF rating, up to UPF 50+. It varies by style and colour, so check the product page before you buy.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "delivery",
+        "international",
+        "returns",
+        "sun"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "trust",
+    "categories",
+    "featured_collection",
+    "shirt_guide",
+    "story",
+    "178964485359bfc7e8",
+    "help",
+    "featured_blog_H7BePV",
+    "faq"
+  ]
+}

@@ -1,0 +1,37 @@
+{%- comment -%}
+  Line drawing of a half-button work shirt with numbered markers.
+  Accepts:
+  - points: {Number} how many markers to show (1 to 6)
+{%- endcomment -%}
+{%- liquid
+  assign markers = '300,262,300,262|235,300,235,372|396,112,512,52|262,470,300,560|238,84,120,40|486,300,560,330' | split: '|'
+-%}
+<svg viewBox="0 0 600 640" role="img" aria-label="Drawing of a half-button, long-sleeved work shirt" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <g class="br-drawing__cloth" fill="rgb(var(--color-background))">
+    <path d="M196 104 C160 118 138 140 128 176 L62 470 C60 482 64 490 74 493 L122 504 C132 506 139 501 141 491 L184 300 Z"/>
+    <path d="M404 104 C440 118 462 140 472 176 L538 470 C540 482 536 490 526 493 L478 504 C468 506 461 501 459 491 L416 300 Z"/>
+    <path d="M238 84 L196 104 C180 150 178 230 180 300 L172 572 C172 584 178 590 190 592 C260 606 340 606 410 592 C422 590 428 584 428 572 L420 300 C422 230 420 150 404 104 L362 84 C340 104 260 104 238 84 Z"/>
+    <path d="M286 122 L314 122 L314 352 L286 352 Z"/>
+    <path d="M238 84 C240 66 252 54 268 50 L332 50 C348 54 360 66 362 84 L336 138 L300 108 L264 138 Z"/>
+    <path d="M204 226 L266 226 L266 292 L235 308 L204 292 Z"/>
+    <path d="M334 226 L396 226 L396 292 L365 308 L334 292 Z"/>
+  </g>
+  <path d="M268 50 C280 66 320 66 332 50 M300 108 L300 122"/>
+  <path d="M204 244 H266 M334 244 H396 M378 226 V304 M286 340 H314 M286 352 L314 340"/>
+  <path d="M68 446 L148 464 M532 446 L452 464"/>
+  <g stroke-width="2" stroke-dasharray="7 6">
+    <path d="M203 112 C188 154 186 230 188 298 M397 112 C412 154 414 230 412 298"/>
+    <path d="M176 556 C250 572 350 572 424 556 M178 564 C250 580 350 580 422 564"/>
+    <path d="M212 116 C240 134 262 142 284 144 M388 116 C360 134 338 142 316 144"/>
+  </g>
+  <g fill="currentColor" stroke="none">
+    <circle cx="300" cy="146" r="5"/><circle cx="300" cy="186" r="5"/><circle cx="300" cy="226" r="5"/><circle cx="300" cy="306" r="5"/>
+    <circle cx="235" cy="262" r="4"/><circle cx="365" cy="262" r="4"/>
+  </g>
+  {%- for marker in markers limit: points -%}
+    {%- assign p = marker | split: ',' -%}
+    <path d="M{{ p[0] }} {{ p[1] }} L{{ p[2] }} {{ p[3] }}" stroke-width="2"/>
+    <circle cx="{{ p[2] }}" cy="{{ p[3] }}" r="21" fill="rgb(var(--color-foreground))" stroke="rgb(var(--color-background))" stroke-width="4"/>
+    <text x="{{ p[2] }}" y="{{ p[3] | plus: 7 }}" text-anchor="middle" fill="rgb(var(--color-background))" stroke="none" font-size="21" font-weight="700">{{ forloop.index }}</text>
+  {%- endfor -%}
+</svg>
