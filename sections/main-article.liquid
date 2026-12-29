@@ -54,7 +54,7 @@
           </h1>
           {%- if block.settings.blog_show_date -%}
             <span class="circle-divider caption-with-letter-spacing">
-              {{- article.published_at | time_tag: format: 'date' -}}
+              {{- article.published_at | time_tag: '%-d %B %Y' -}}
             </span>
           {%- endif -%}
           {%- if block.settings.blog_show_author -%}
@@ -70,7 +70,8 @@
           {{ block.shopify_attributes }}
         >
           {%- comment -%} The article title is the page's only H1, so H1s in the content become H2s. {%- endcomment -%}
-          {{ article.content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
+          {%- assign br_title = article.title | prepend: '<h2>' | append: '</h2>' -%}
+          {{ article.content | replace: '<h1', '<h2' | replace: ' </h1>', '</h1>' | replace: '</h1>', '</h2>' | remove_first: br_title }}
         </div>
 
       {%- when 'share' -%}
@@ -123,7 +124,7 @@
                   <footer class="right">
                     <span class="circle-divider caption-with-letter-spacing">{{ comment.author }}</span
                     ><span class="caption-with-letter-spacing">
-                      {{- comment.created_at | time_tag: format: 'date' -}}
+                      {{- comment.created_at | time_tag: '%-d %B %Y' -}}
                     </span>
                   </footer>
                 </article>
