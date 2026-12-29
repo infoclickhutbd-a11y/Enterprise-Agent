@@ -454,6 +454,7 @@
 @media screen and (max-width: 749px) {
   .br-page .rte .br-table table {
     min-width: 48rem;
+    table-layout: auto;
   }
 }
 .br-cart.is-empty .cart__footer {
