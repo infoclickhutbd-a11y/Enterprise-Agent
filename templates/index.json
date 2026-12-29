@@ -37,7 +37,7 @@
           "type": "point",
           "settings": {
             "icon": "stopwatch",
-            "text": "Dispatched within 3 working days",
+            "text": "Dispatched within 2 working days",
             "link": "/policies/shipping-policy"
           }
         },
@@ -317,7 +317,7 @@
           "type": "question",
           "settings": {
             "question": "How long does UK delivery take?",
-            "answer": "<p>We dispatch within 3 working days by Royal Mail 2nd Class. Delivery then takes 2 to 4 working days.</p><p>Standard UK delivery costs £4.00, or it's free when you buy 2 or more shirts. See our <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>"
+            "answer": "<p>We dispatch within 2 working days by Royal Mail 2nd Class. Delivery then takes 2 to 4 working days.</p><p>Standard UK delivery costs £4.00, or it's free when you buy 2 or more shirts. See our <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>"
           }
         },
         "international": {

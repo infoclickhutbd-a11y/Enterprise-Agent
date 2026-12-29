@@ -57,7 +57,7 @@
             "icon_1": "truck",
             "heading_1": "Free UK shipping when you buy 2+ shirts",
             "icon_2": "stopwatch",
-            "heading_2": "Dispatched within 3 working days",
+            "heading_2": "Dispatched within 2 working days",
             "icon_3": "return",
             "heading_3": "Free 30-day UK returns on unworn shirts"
           }
@@ -67,7 +67,7 @@
           "settings": {
             "heading": "Delivery",
             "icon": "truck",
-            "content": "<p>UK: £4.00, or free when you buy 2 or more shirts. We dispatch within 3 working days by Royal Mail 2nd Class, and delivery then takes 2 to 4 working days.</p><p>EU: £18.45, 2 to 11 working days after dispatch. Rest of the world: £36.50, 3 to 17 working days after dispatch. Customs duties and import taxes are not included.</p><p>Read the full <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>",
+            "content": "<p>UK: £4.00, or free when you buy 2 or more shirts. We dispatch within 2 working days by Royal Mail 2nd Class, and delivery then takes 2 to 4 working days.</p><p>EU: £18.45, 2 to 11 working days after dispatch. Rest of the world: £36.50, 3 to 17 working days after dispatch. Customs duties and import taxes are not included.</p><p>Read the full <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>",
             "page": ""
           }
         },
