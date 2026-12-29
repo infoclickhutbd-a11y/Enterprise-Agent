@@ -1,0 +1,93 @@
+{%- comment -%}
+  Bleak Ridge: Collection header
+  Shows the collection name, the first sentence of its description, links to the
+  other collections and the collection photo (large screens only).
+  Edit the name, description and photo under Products > Collections.
+{%- endcomment -%}
+{{ 'br-sections.css' | asset_url | stylesheet_tag }}
+{{ 'br-pages.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign show_photo = false
+  if section.settings.show_image and collection.image
+    assign show_photo = true
+  endif
+  assign intro = ''
+  if section.settings.show_intro and collection.description != blank
+    assign first_block = collection.description | split: '</p>' | first | split: '<p' | last
+    assign intro = first_block | prepend: '<p' | strip_html | strip | split: '. ' | first | strip
+    assign last_character = intro | slice: -1, 1
+    if intro != blank and last_character != '.' and last_character != '!' and last_character != '?'
+      assign intro = intro | append: '.'
+    endif
+  endif
+-%}
+
+<div class="br-coll{% if show_photo %} br-coll--photo{% endif %} color-{{ section.settings.color_scheme }} gradient">
+  <div class="br-coll__content br-band{% unless show_photo %} page-width{% endunless %}">
+    <h1 class="br-band__title">{{ collection.title | escape }}</h1>
+    {%- if intro != blank -%}
+      <p class="br-band__text">{{ intro }}</p>
+    {%- endif -%}
+    {%- if section.blocks.size > 0 -%}
+      <nav aria-label="{{ section.settings.nav_label | escape }}">
+        <ul class="br-chips" role="list">
+          {%- for block in section.blocks -%}
+            {%- assign linked = block.settings.collection -%}
+            {%- if linked != blank -%}
+              <li {{ block.shopify_attributes }}>
+                <a
+                  class="br-chip"
+                  href="{{ linked.url }}"
+                  {% if linked.handle == collection.handle %}
+                    aria-current="page"
+                  {% endif %}
+                >
+                  {{- block.settings.label | default: linked.title | escape -}}
+                </a>
+              </li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+      </nav>
+    {%- endif -%}
+  </div>
+  {%- if show_photo -%}
+    <div class="br-coll__media" style="--br-photo-y: {{ section.settings.photo_position }}%;">
+      {{
+        collection.image
+        | image_url: width: 1400
+        | image_tag: loading: 'lazy', widths: '500, 700, 900, 1100, 1400', sizes: '42vw'
+      }}
+    </div>
+  {%- endif -%}
+</div>
+
+{% schema %}
+{
+  "name": "Collection header",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["collection"] },
+  "settings": [
+    { "type": "paragraph", "content": "The name, description and photo come from Products > Collections." },
+    { "type": "checkbox", "id": "show_intro", "label": "Show first sentence of the description", "default": true },
+    { "type": "checkbox", "id": "show_image", "label": "Show collection photo on large screens", "default": true },
+    { "type": "range", "id": "photo_position", "min": 0, "max": 100, "step": 5, "unit": "%", "label": "Vertical crop", "default": 20 },
+    { "type": "text", "id": "nav_label", "label": "Links label for screen readers", "default": "Shirt collections" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection link",
+      "limit": 6,
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "label", "label": "Label", "info": "Leave empty to use the collection name." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Collection header" }]
+}
+{% endschema %}

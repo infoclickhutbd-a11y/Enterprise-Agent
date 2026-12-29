@@ -1,6 +1,7 @@
 {{ 'section-blog-post.css' | asset_url | stylesheet_tag }}
+{{ 'br-pages.css' | asset_url | stylesheet_tag }}
 
-<article class="article-template">
+<article class="article-template br-article">
   {%- for block in section.blocks -%}
     {%- case block.type -%}
       {%- when '@app' -%}
@@ -68,7 +69,8 @@
           class="article-template__content page-width page-width--narrow rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
           {{ block.shopify_attributes }}
         >
-          {{ article.content }}
+          {%- comment -%} The article title is the page's only H1, so H1s in the content become H2s. {%- endcomment -%}
+          {{ article.content | replace: '<h1', '<h2' | replace: '</h1>', '</h2>' }}
         </div>
 
       {%- when 'share' -%}

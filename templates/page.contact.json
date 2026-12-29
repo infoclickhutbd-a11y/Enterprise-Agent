@@ -1,25 +1,66 @@
 {
   "sections": {
     "main": {
-      "type": "main-page",
+      "type": "br-page",
       "settings": {
-        "padding_top": 36,
-        "padding_bottom": 36
+        "show_content": false,
+        "header_color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
+        "padding_top": 48,
+        "padding_bottom": 0,
+        "text": "<p>Questions about sizing, an order or a return? Email or call us, or use the form.</p>"
       }
     },
     "form": {
-      "type": "contact-form",
+      "type": "br-contact",
+      "settings": {
+        "heading": "Send us a message",
+        "email": "customerservices@bleakridge.co.uk",
+        "phone": "+44 7740 081644",
+        "address": "<p>Bleak Ridge<br/>Felkington<br/>Berwick-upon-Tweed<br/>Northumberland<br/>TD15 2NR</p>",
+        "company": "<p>Bleak Ridge is a trading name of Cockcroft (Property Services) Ltd, registered in England and Wales, company number 12790027.</p>",
+        "color_scheme": "scheme-1",
+        "padding_top": 56,
+        "padding_bottom": 80
+      }
+    },
+    "help": {
+      "type": "br-help",
       "settings": {
         "heading": "",
-        "heading_size": "h1",
-        "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
+        "color_scheme": "scheme-2",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "sizing": {
+          "type": "panel",
+          "settings": {
+            "title": "Find your size",
+            "text": "<p>Men's shirts run from XS to 5XL, women's from 6 to 22 and children's from 2 to 16. If you're between sizes, size up for easier movement.</p>",
+            "link_label": "Open the size guide",
+            "link": "shopify://pages/sizing"
+          }
+        },
+        "embroidery": {
+          "type": "panel",
+          "settings": {
+            "title": "Add your farm or business logo",
+            "text": "<p>We embroider shirts for orders of 10 or more, usually in 10 to 15 working days. Embroidered shirts can't be returned.</p>",
+            "link_label": "Ask for an embroidery quote",
+            "link": "shopify://pages/embroidery"
+          }
+        }
+      },
+      "block_order": [
+        "sizing",
+        "embroidery"
+      ]
     }
   },
   "order": [
     "main",
-    "form"
+    "form",
+    "help"
   ]
 }

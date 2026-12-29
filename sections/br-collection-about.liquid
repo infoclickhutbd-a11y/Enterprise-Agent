@@ -1,0 +1,31 @@
+{%- comment -%} Bleak Ridge: full collection description, shown below the products. {%- endcomment -%}
+{{ 'br-sections.css' | asset_url | stylesheet_tag }}
+{{ 'br-pages.css' | asset_url | stylesheet_tag }}
+
+{%- if collection.description != blank -%}
+  <div class="color-{{ section.settings.color_scheme }} gradient">
+    <div class="page-width br-section" style="--br-pt: {{ section.settings.padding_top }}px; --br-pb: {{ section.settings.padding_bottom }}px;">
+      <div class="br-about">
+        <h2 class="br-heading">{{ section.settings.heading | default: collection.title | escape }}</h2>
+        <div class="rte">{{ collection.description }}</div>
+      </div>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Collection description",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["collection"] },
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "About this collection" },
+    { "type": "header", "content": "Section" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Top padding", "default": 56 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "presets": [{ "name": "Collection description" }]
+}
+{% endschema %}

@@ -1,4 +1,5 @@
 {{ 'component-cart.css' | asset_url | stylesheet_tag }}
+{{ 'br-pages.css' | asset_url | stylesheet_tag }}
 {{ 'component-totals.css' | asset_url | stylesheet_tag }}
 {{ 'component-price.css' | asset_url | stylesheet_tag }}
 {{ 'component-discounts.css' | asset_url | stylesheet_tag }}
@@ -18,7 +19,7 @@
 {%- endstyle -%}
 
 <div
-  class="gradient color-{{ section.settings.color_scheme }}{% if cart == empty %} is-empty{% endif %}"
+  class="br-cart gradient color-{{ section.settings.color_scheme }}{% if cart == empty %} is-empty{% endif %}"
   id="main-cart-footer"
   data-id="{{ section.id }}"
 >
@@ -44,6 +45,26 @@
               {% render block %}
             {%- when 'subtotal' -%}
               <div class="js-contents" {{ block.shopify_attributes }}>
+                {%- liquid
+                  comment
+                    Bleak Ridge: free shipping message. The quantity must match the
+                    automatic "Free shipping" discount under Discounts. Gift cards don't count.
+                  endcomment
+                  assign br_count = 0
+                  for item in cart.items
+                    unless item.product.gift_card?
+                      assign br_count = br_count | plus: item.quantity
+                    endunless
+                  endfor
+                  assign br_left = block.settings.offer_quantity | minus: br_count
+                -%}
+                {%- if block.settings.offer_quantity > 0 and br_count > 0 -%}
+                  {%- if br_left > 0 and block.settings.offer_text != blank -%}
+                    <p class="br-cart-offer">{{ block.settings.offer_text | replace: '[count]', br_left | escape }}</p>
+                  {%- elsif br_left <= 0 and block.settings.offer_met != blank -%}
+                    <p class="br-cart-offer">{{ block.settings.offer_met | escape }}</p>
+                  {%- endif -%}
+                {%- endif -%}
                 <div>
                   {%- if cart.cart_level_discount_applications.size > 0 -%}
                     <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
@@ -118,6 +139,9 @@
                   {{ 'sections.cart.checkout' | t }}
                 </button>
               </div>
+              {%- if block.settings.note != blank -%}
+                <div class="br-cart-note">{{ block.settings.note }}</div>
+              {%- endif -%}
 
               {%- if additional_checkout_buttons -%}
                 <div class="cart__dynamic-checkout-buttons additional-checkout-buttons">
@@ -173,12 +197,20 @@
     {
       "type": "subtotal",
       "name": "t:sections.main-cart-footer.blocks.subtotal.name",
-      "limit": 1
+      "limit": 1,
+      "settings": [
+        { "type": "range", "id": "offer_quantity", "min": 0, "max": 10, "step": 1, "label": "Items needed for free shipping", "info": "Must match your automatic free shipping discount. 0 hides the message.", "default": 0 },
+        { "type": "text", "id": "offer_text", "label": "Message before", "info": "[count] shows how many more items are needed.", "default": "Add [count] more for free shipping" },
+        { "type": "text", "id": "offer_met", "label": "Message after", "default": "You qualify for free shipping" }
+      ]
     },
     {
       "type": "buttons",
       "name": "t:sections.main-cart-footer.blocks.buttons.name",
-      "limit": 1
+      "limit": 1,
+      "settings": [
+        { "type": "richtext", "id": "note", "label": "Text below the button" }
+      ]
     },
     {
       "type": "@app"

@@ -1,0 +1,97 @@
+{%- comment -%}
+  Bleak Ridge: Page
+  Shows the page title and content from Online Store > Pages.
+  - Tables scroll sideways on small screens, and pages with tables get jump links.
+  - Headings that start with "Q:" become expandable questions.
+{%- endcomment -%}
+{{ 'br-sections.css' | asset_url | stylesheet_tag }}
+{{ 'br-pages.css' | asset_url | stylesheet_tag }}
+
+<div class="color-{{ section.settings.header_color_scheme }} gradient">
+  <div class="page-width br-band">
+    <h1 class="br-band__title">{{ page.title | escape }}</h1>
+    {%- if section.settings.text != blank -%}
+      <div class="br-band__text">{{ section.settings.text }}</div>
+    {%- endif -%}
+  </div>
+</div>
+{%- if section.settings.show_content and page.content != blank -%}
+  <div class="color-{{ section.settings.color_scheme }} gradient">
+    <div class="page-width br-section" style="--br-pt: {{ section.settings.padding_top }}px; --br-pb: {{ section.settings.padding_bottom }}px;">
+      <div class="br-page">
+        <div class="rte">
+          {%- if page.content contains '<table' -%}
+            {%- assign parts = page.content
+              | replace: '<table', '<div class="br-table" tabindex="0"><table'
+              | replace: '</table>', '</table></div>'
+              | split: '<h2>'
+            -%}
+            {{ parts.first }}
+            {%- if parts.size > 2 -%}
+              <nav aria-label="{{ page.title | escape }}">
+                <ul class="br-chips" role="list">
+                  {%- for part in parts offset: 1 -%}
+                    <li>
+                      <a class="br-chip" href="#part-{{ forloop.index }}">{{ part | split: '</h2>' | first | strip_html }}</a>
+                    </li>
+                  {%- endfor -%}
+                </ul>
+              </nav>
+            {%- endif -%}
+            {%- for part in parts offset: 1 -%}
+              {%- assign heading = part | split: '</h2>' | first -%}
+              {%- assign heading_end = heading | append: '</h2>' -%}
+              <h2 id="part-{{ forloop.index }}">{{ heading }}</h2>
+              {{ part | remove_first: heading_end }}
+            {%- endfor -%}
+          {%- elsif page.content contains '<h3>Q:' -%}
+            {%- assign parts = page.content | split: '<h3>Q:' -%}
+            {{ parts.first }}
+            {%- for part in parts offset: 1 -%}
+              {%- liquid
+                assign pieces = part | split: '</h3>'
+                assign question = pieces[0] | strip
+                assign after = pieces[1] | split: '<h2>'
+              -%}
+              <details class="br-faq__item">
+                <summary>
+                  <span>{{ question }}</span>
+                  <span class="svg-wrapper">{{ 'icon-caret.svg' | inline_asset_content }}</span>
+                </summary>
+                <div class="br-copy">{{ after[0] }}</div>
+              </details>
+              {%- if after.size > 1 -%}
+                {%- assign heading = after[1] | split: '</h2>' | first -%}
+                {%- assign heading_end = heading | append: '</h2>' -%}
+                <h2>{{ heading }}</h2>
+                {{ after[1] | remove_first: heading_end }}
+              {%- endif -%}
+            {%- endfor -%}
+          {%- else -%}
+            {{ page.content }}
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Page",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["page"] },
+  "settings": [
+    { "type": "paragraph", "content": "Edit the page title and content under Online Store > Pages." },
+    { "type": "richtext", "id": "text", "label": "Introduction", "info": "Optional. Shown on every page that uses this template." },
+    { "type": "checkbox", "id": "show_content", "label": "Show page content", "default": true },
+    { "type": "color_scheme", "id": "header_color_scheme", "label": "Title color scheme", "default": "scheme-3" },
+    { "type": "header", "content": "Section" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-1" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Top padding", "default": 56 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Bottom padding", "default": 72 }
+  ],
+  "presets": [{ "name": "Page" }]
+}
+{% endschema %}

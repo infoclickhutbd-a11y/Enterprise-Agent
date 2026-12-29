@@ -1,1 +1,51 @@
-{"sections":{"main":{"type":"main-404","settings":{}}},"order":["main"]}
+{
+  "sections": {
+    "main": {
+      "type": "main-404",
+      "settings": {
+        "heading": "We can't find that page",
+        "text": "<p>It may have moved or been removed. Try one of our shirt collections instead.</p>",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "categories": {
+      "type": "br-categories",
+      "settings": {
+        "heading": "Shop by category",
+        "show_price": true,
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 48
+      },
+      "blocks": {
+        "men": {
+          "type": "category",
+          "settings": {
+            "collection": "mens-shirts"
+          }
+        },
+        "women": {
+          "type": "category",
+          "settings": {
+            "collection": "womens-shirts"
+          }
+        },
+        "children": {
+          "type": "category",
+          "settings": {
+            "collection": "childrens-shirts"
+          }
+        }
+      },
+      "block_order": [
+        "men",
+        "women",
+        "children"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "categories"
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "sections": {
+    "main": {
+      "type": "br-page",
+      "settings": {
+        "show_content": false,
+        "header_color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "story": {
+      "type": "br-story",
+      "settings": {
+        "image": "shopify://shop_images/rn-image_picker_lib_temp_223c0227-ebff-4978-84c8-8968c00cef22.jpg",
+        "image_2": "shopify://shop_images/20250411_100340.jpg",
+        "heading": "Built on the land. Built to last.",
+        "text": "<p>Bleak Ridge is a family-run business in the rugged countryside of northern Northumberland. We sell premium country clothing and workwear for people who work hard outdoors and need gear that keeps up.</p><p>We're farmers ourselves, and for a long time we struggled to find work shirts that could handle the daily grind. Then we discovered RB Sellars, an Australian brand designed for exactly the tough conditions we face every day.</p><p>The shirts were durable, breathable and comfortable, and they lasted. When friends and neighbours started asking where we got them, we knew we had to bring them to the UK.</p><p>Today, Bleak Ridge is an authorised UK stockist of RB Sellars clothing.</p>",
+        "signature": "Isobel & Stephen",
+        "link_label": "Shop our shirts",
+        "link": "shopify://collections/tough-cotton-work-shirts",
+        "color_scheme": "scheme-1",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "trust": {
+      "type": "br-trust",
+      "settings": {
+        "heading": "Why shop with Bleak Ridge",
+        "color_scheme": "scheme-2",
+        "padding_top": 24,
+        "padding_bottom": 24
+      },
+      "blocks": {
+        "shipping": {
+          "type": "point",
+          "settings": {
+            "icon": "truck",
+            "text": "Free UK shipping when you buy 2+ shirts",
+            "link": "/policies/shipping-policy"
+          }
+        },
+        "dispatch": {
+          "type": "point",
+          "settings": {
+            "icon": "stopwatch",
+            "text": "Dispatched within 2 working days",
+            "link": "/policies/shipping-policy"
+          }
+        },
+        "returns": {
+          "type": "point",
+          "settings": {
+            "icon": "return",
+            "text": "Free 30-day UK returns",
+            "link": "/policies/refund-policy"
+          }
+        },
+        "stockist": {
+          "type": "point",
+          "settings": {
+            "icon": "check_mark",
+            "text": "Authorised UK stockist of RB Sellars",
+            "link": "shopify://pages/about-us"
+          }
+        }
+      },
+      "block_order": [
+        "shipping",
+        "dispatch",
+        "returns",
+        "stockist"
+      ]
+    },
+    "guide": {
+      "type": "br-shirt-guide",
+      "settings": {
+        "heading": "What makes it a work shirt",
+        "text": "<p>RB Sellars shirts are designed in Australia for farm work. This is what you get for your money.</p>",
+        "caption": "Drawing shows a half-button Burton workshirt. Details vary by style.",
+        "link_label": "See all shirts",
+        "link": "shopify://collections/tough-cotton-work-shirts",
+        "color_scheme": "scheme-2",
+        "padding_top": 80,
+        "padding_bottom": 80
+      },
+      "blocks": {
+        "placket": {
+          "type": "feature",
+          "settings": {
+            "title": "Half-button or full-button",
+            "text": "<p>Half-button shirts pull on over your head. Full-button styles are in the range too.</p>"
+          }
+        },
+        "pockets": {
+          "type": "feature",
+          "settings": {
+            "title": "Two chest pockets",
+            "text": "<p>One has a slot for a pen.</p>"
+          }
+        },
+        "stitching": {
+          "type": "feature",
+          "settings": {
+            "title": "Double-stitched seams",
+            "text": "<p>Reinforced where a work shirt takes the strain.</p>"
+          }
+        },
+        "cloth": {
+          "type": "feature",
+          "settings": {
+            "title": "100% cotton twill",
+            "text": "<p>Breathable, in mid-weight and lightweight cloth.</p>"
+          }
+        },
+        "sun": {
+          "type": "feature",
+          "settings": {
+            "title": "Sun protection up to UPF 50+",
+            "text": "<p>The rating depends on the style and colour. Check the product page for yours.</p>"
+          }
+        },
+        "fit": {
+          "type": "feature",
+          "settings": {
+            "title": "Long sleeves, relaxed fit",
+            "text": "<p>Room to lift, reach and bend. Short-sleeved styles are available for men.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "placket",
+        "pockets",
+        "stitching",
+        "cloth",
+        "sun",
+        "fit"
+      ]
+    },
+    "categories": {
+      "type": "br-categories",
+      "settings": {
+        "heading": "Shop by category",
+        "show_price": true,
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 48
+      },
+      "blocks": {
+        "men": {
+          "type": "category",
+          "settings": {
+            "collection": "mens-shirts"
+          }
+        },
+        "women": {
+          "type": "category",
+          "settings": {
+            "collection": "womens-shirts"
+          }
+        },
+        "children": {
+          "type": "category",
+          "settings": {
+            "collection": "childrens-shirts"
+          }
+        }
+      },
+      "block_order": [
+        "men",
+        "women",
+        "children"
+      ]
+    }
+  },
+  "order": [
+    "main",
+    "story",
+    "trust",
+    "guide",
+    "categories"
+  ]
+}
