@@ -79,21 +79,29 @@
             "content": "<p>Ask for a return within 30 days of receiving your order. Items must be unworn, with tags and in the original packaging. Sale items, gift cards and embroidered shirts can't be returned unless faulty.</p><p>Read the full <a href=\"/policies/refund-policy\">Refund policy</a>.</p>",
             "page": ""
           }
+        },
+        "size_guide": {
+          "type": "popup",
+          "settings": {
+            "text": "Size guide",
+            "page": "sizing"
+          }
         }
       },
       "block_order": [
         "vendor",
         "title",
+        "judge_me_reviews_preview_badge_brM93B",
         "price",
         "variant_picker",
+        "size_guide",
         "quantity_selector",
         "buy_buttons",
         "assurances",
         "description",
         "delivery",
         "returns",
-        "share",
-        "judge_me_reviews_preview_badge_brM93B"
+        "share"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -101,7 +109,7 @@
         "media_size": "large",
         "constrain_to_viewport": true,
         "media_fit": "contain",
-        "gallery_layout": "stacked",
+        "gallery_layout": "thumbnail_slider",
         "mobile_thumbnails": "hide",
         "media_position": "left",
         "image_zoom": "lightbox",
@@ -120,7 +128,7 @@
         "columns_desktop": 4,
         "columns_mobile": "2",
         "color_scheme": "scheme-1",
-        "image_ratio": "square",
+        "image_ratio": "portrait",
         "image_shape": "default",
         "show_secondary_image": true,
         "show_vendor": false,
