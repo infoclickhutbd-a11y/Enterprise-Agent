@@ -29,7 +29,7 @@
           "type": "point",
           "settings": {
             "icon": "truck",
-            "text": "Free shipping when you buy 2+ shirts",
+            "text": "Free UK shipping when you buy 2+ shirts",
             "link": "/policies/shipping-policy"
           }
         },
@@ -37,7 +37,7 @@
           "type": "point",
           "settings": {
             "icon": "stopwatch",
-            "text": "Usually dispatched within 2 working days",
+            "text": "Dispatched within 3 working days",
             "link": "/policies/shipping-policy"
           }
         },
@@ -45,7 +45,7 @@
           "type": "point",
           "settings": {
             "icon": "return",
-            "text": "30-day returns on unworn shirts",
+            "text": "Free 30-day UK returns",
             "link": "/policies/refund-policy"
           }
         },
@@ -317,21 +317,21 @@
           "type": "question",
           "settings": {
             "question": "How long does UK delivery take?",
-            "answer": "<p>We normally dispatch within 2 working days by Royal Mail 2nd Class. Delivery typically takes 3 to 5 working days after that, and occasionally up to 10.</p><p>See our <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>"
+            "answer": "<p>We dispatch within 3 working days by Royal Mail 2nd Class. Delivery then takes 2 to 4 working days.</p><p>Standard UK delivery costs £4.00, or it's free when you buy 2 or more shirts. See our <a href=\"/policies/shipping-policy\">Shipping policy</a>.</p>"
           }
         },
         "international": {
           "type": "question",
           "settings": {
             "question": "Do you ship outside the UK?",
-            "answer": "<p>Yes, by Royal Mail International Tracked. The cost is worked out at checkout. Any customs duties or import taxes are paid by the customer and are not included in the shipping price.</p>"
+            "answer": "<p>Yes. Delivery costs £18.45 to the EU and £36.50 to the rest of the world. It takes 2 to 11 working days to the EU and 3 to 17 elsewhere, after dispatch.</p><p>Any customs duties or import taxes are paid by the customer and are not included.</p>"
           }
         },
         "returns": {
           "type": "question",
           "settings": {
             "question": "What if my shirt doesn't fit?",
-            "answer": "<p>You have 30 days after receiving your order to ask for a return. Shirts must be unworn, with tags and in the original packaging. Email <a href=\"mailto:customerservices@bleakridge.co.uk\">customerservices@bleakridge.co.uk</a> first and we'll send instructions.</p><p>Sale items, gift cards and embroidered shirts can't be returned unless faulty. See our <a href=\"/policies/refund-policy\">Refund policy</a>.</p>"
+            "answer": "<p>Returns are free in the UK. You have 30 days after receiving your order to ask for one. Shirts must be unworn, with tags and in the original packaging. Email <a href=\"mailto:customerservices@bleakridge.co.uk\">customerservices@bleakridge.co.uk</a> first and we'll send instructions.</p><p>Outside the UK, you pay the return postage. Gift cards and embroidered shirts can't be returned unless faulty. See our <a href=\"/policies/refund-policy\">Refund policy</a>.</p>"
           }
         },
         "sun": {
