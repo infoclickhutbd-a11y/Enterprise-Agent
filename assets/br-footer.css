@@ -188,3 +188,14 @@
     justify-content: flex-end;
   }
 }
+@media screen and (min-width: 990px) {
+  .br-footer__grid--five {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4rem 3.2rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .br-footer__grid--five {
+    grid-template-columns: minmax(0, 3.4fr) minmax(0, 1.8fr) minmax(0, 1.8fr) minmax(0, 1.9fr) minmax(0, 3.1fr);
+  }
+}

@@ -12,7 +12,7 @@
       "type": "br-footer",
       "settings": {
         "legal_text": "Cockcroft (Property Services) Ltd, trading as Bleak Ridge. Company number 12790027, registered in England and Wales. Registered address: Felkington, Berwick-upon-Tweed, Northumberland, TD15 2NR.",
-        "show_policy": true,
+        "show_policy": false,
         "payment_enable": true,
         "color_scheme": "scheme-3",
         "padding_top": 72,
@@ -44,6 +44,12 @@
             "expand": true
           }
         },
+        "policies": {
+          "type": "policies",
+          "settings": {
+            "heading": "Policies"
+          }
+        },
         "newsletter": {
           "type": "newsletter",
           "settings": {
@@ -59,6 +65,7 @@
         "brand",
         "shop",
         "help",
+        "policies",
         "newsletter"
       ]
     }

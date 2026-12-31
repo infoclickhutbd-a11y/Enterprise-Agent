@@ -45,7 +45,7 @@
           "type": "point",
           "settings": {
             "icon": "return",
-            "text": "Free 30-day UK returns",
+            "text": "30-day returns on unworn shirts",
             "link": "/policies/refund-policy"
           }
         },
@@ -331,7 +331,7 @@
           "type": "question",
           "settings": {
             "question": "What if my shirt doesn't fit?",
-            "answer": "<p>Returns are free in the UK. You have 30 days after receiving your order to ask for one. Shirts must be unworn, with tags and in the original packaging. Email <a href=\"mailto:customerservices@bleakridge.co.uk\">customerservices@bleakridge.co.uk</a> first and we'll send instructions.</p><p>Outside the UK, you pay the return postage. Sale items, gift cards and embroidered shirts aren't covered by our 30-day returns unless faulty. See our <a href=\"/policies/refund-policy\">Refund policy</a>.</p>"
+            "answer": "<p>You have 30 days after receiving your order to ask for a return. Shirts must be unworn, with tags and in the original packaging. Email <a href=\"mailto:customerservices@bleakridge.co.uk\">customerservices@bleakridge.co.uk</a> first and we'll send instructions.</p><p>You pay the return postage unless the item is faulty or incorrect. Sale items, gift cards and embroidered shirts aren't covered by our 30-day returns unless faulty. See our <a href=\"/policies/refund-policy\">Refund policy</a>.</p>"
           }
         },
         "sun": {

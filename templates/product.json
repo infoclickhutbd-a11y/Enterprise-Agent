@@ -59,7 +59,7 @@
             "icon_2": "stopwatch",
             "heading_2": "Dispatched within 2 working days",
             "icon_3": "return",
-            "heading_3": "Free 30-day UK returns on unworn shirts"
+            "heading_3": "30-day returns on unworn shirts"
           }
         },
         "delivery": {
@@ -76,7 +76,7 @@
           "settings": {
             "heading": "Returns",
             "icon": "return",
-            "content": "<p>UK returns are free. Ask for a return within 30 days of receiving your order. Items must be unworn, with tags and in the original packaging.</p><p>Outside the UK, you pay the return postage. Sale items, gift cards and embroidered shirts aren't covered by our 30-day returns unless faulty.</p><p>Read the full <a href=\"/policies/refund-policy\">Refund policy</a>.</p>",
+            "content": "<p>Ask for a return within 30 days of receiving your order. Items must be unworn, with tags and in the original packaging.</p><p>You pay the return postage unless the item is faulty or incorrect. Sale items, gift cards and embroidered shirts aren't covered by our 30-day returns unless faulty.</p><p>Read the full <a href=\"/policies/refund-policy\">Refund policy</a>.</p>",
             "page": ""
           }
         },

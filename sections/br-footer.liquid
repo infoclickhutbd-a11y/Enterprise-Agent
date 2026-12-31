@@ -1,6 +1,6 @@
 {%- comment -%}
   Bleak Ridge: Footer
-  Columns: [business details] [shop menu] [help menu] [newsletter]
+  Columns: [business details] [shop menu] [help menu] [policies] [newsletter]
   Bottom: legal line, every published policy, payment icons.
 
   Phone, email and address fall back to Settings > Store details when left empty.
@@ -15,7 +15,7 @@
     class="page-width br-footer__inner"
     style="--br-pt: {{ section.settings.padding_top }}px; --br-pb: {{ section.settings.padding_bottom }}px;"
   >
-    <div class="br-footer__grid">
+    <div class="br-footer__grid{% if section.blocks.size > 4 %} br-footer__grid--five{% endif %}">
       {%- for block in section.blocks -%}
         <div class="br-footer__col br-footer__col--{{ block.type }}" {{ block.shopify_attributes }}>
           {%- case block.type -%}
@@ -76,6 +76,18 @@
                       {%- endfor -%}
                     {%- else -%}
                       <li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </ul>
+              {%- endif -%}
+
+            {%- when 'policies' -%}
+              {%- if shop.policies.size > 0 -%}
+                <h2 class="br-footer__heading">{{ block.settings.heading | escape }}</h2>
+                <ul class="br-footer__links" role="list">
+                  {%- for policy in shop.policies -%}
+                    {%- if policy != blank -%}
+                      <li><a href="{{ policy.url }}">{{ policy.title | escape }}</a></li>
                     {%- endif -%}
                   {%- endfor -%}
                 </ul>
@@ -160,10 +172,10 @@
   "tag": "div",
   "class": "section",
   "enabled_on": { "groups": ["footer"] },
-  "max_blocks": 4,
+  "max_blocks": 5,
   "settings": [
     { "type": "text", "id": "legal_text", "label": "Legal line after ©", "info": "Registered company name, trading name, company number and registered address." },
-    { "type": "checkbox", "id": "show_policy", "label": "Show policy links", "default": true },
+    { "type": "checkbox", "id": "show_policy", "label": "Show policy links in the bottom line", "info": "Turn this off when you use the Policies column.", "default": true },
     { "type": "checkbox", "id": "payment_enable", "label": "Show payment icons", "default": true },
     { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-3" },
     { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Top padding", "default": 72 },
@@ -191,6 +203,15 @@
         { "type": "text", "id": "heading", "label": "Heading", "info": "Leave empty to use the menu name." },
         { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" },
         { "type": "checkbox", "id": "expand", "label": "Show dropdown links as a flat list", "default": true }
+      ]
+    },
+    {
+      "type": "policies",
+      "name": "Policies",
+      "limit": 1,
+      "settings": [
+        { "type": "paragraph", "content": "Lists every policy published under Settings > Policies." },
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Policies" }
       ]
     },
     {
