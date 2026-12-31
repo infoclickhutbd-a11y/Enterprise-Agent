@@ -324,7 +324,7 @@
           "type": "question",
           "settings": {
             "question": "Do you ship outside the UK?",
-            "answer": "<p>Yes. Delivery costs £18.45 to the EU and £36.50 to the rest of the world. It takes 2 to 11 working days to the EU and 3 to 17 elsewhere, after dispatch.</p><p>Any customs duties or import taxes are paid by the customer and are not included.</p>"
+            "answer": "<p>Not at the moment. We currently deliver to UK addresses only.</p>"
           }
         },
         "returns": {
